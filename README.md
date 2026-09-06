@@ -12,7 +12,7 @@ In other words, my exploration of physics simulation!
 
 ## Table of Contents
 1. Fluid simulation
-   - Semi-Lagrangian method
+   - Semi-Lagrangian method (work-in-progress)
 
 ## Contributors
 Thank you [sangkunine](https://github.com/sangkunine) for your mentorship.
